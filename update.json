@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/hosseinamsoltan1/soltan-releases/releases/download/v2.0/Soltan-v2.0.apk",
-  "sha256": "e2d8bc5f5bd69d09a18ce9eed7a4970915b63ede5491fa4de5f99dace7942cf1",
-  "changelog": "گروه‌بندی ساب‌های جدا و آپدیت خودکار داخل برنامه"
+  "versionCode": 5,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/hosseinamsoltan1/soltan-releases/releases/download/v2.1/Soltan-v2.1.apk",
+  "sha256": "8dbfe3019be3a2e23810a7e964e801cc61e64c40a81d889ff3b6781912d1343a",
+  "changelog": "ویجت کوچک مربعی"
 }
