@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/hosseinamsoltan1/soltan-releases/releases/download/v2.1/Soltan-v2.1.apk",
-  "sha256": "8dbfe3019be3a2e23810a7e964e801cc61e64c40a81d889ff3b6781912d1343a",
-  "changelog": "ویجت کوچک مربعی"
+  "versionCode": 6,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/hosseinamsoltan1/soltan-releases/releases/download/v2.2/Soltan-v2.2.apk",
+  "sha256": "6049e1352d3002f5355578253f03c5b6ff7e2a1ba8b8a6771bfc57e33b30dba0",
+  "changelog": "دکمه تنظیمات سریع و اتصال فوری روی سرور آخر"
 }
